@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <EnableDynamicLoading>true</EnableDynamicLoading>
+        <RootNamespace>KnightEngine.Core</RootNamespace>
+
+        <!-- Use NativeAOT. -->
+        <PublishAOT>true</PublishAOT>
+        <LangVersion>latestmajor</LangVersion>
+        <AssemblyName>KnightEngine.Core</AssemblyName>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <Folder Include="src\" />
+    </ItemGroup>
+
+</Project>

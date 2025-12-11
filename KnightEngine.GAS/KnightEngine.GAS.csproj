@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <EnableDynamicLoading>true</EnableDynamicLoading>
+        <RootNamespace>KnightEngine.GAS</RootNamespace>
+
+        <!-- Use NativeAOT. -->
+        <PublishAOT>true</PublishAOT>
+        <LangVersion>latestmajor</LangVersion>
+        <AssemblyName>KnightEngine.GAS</AssemblyName>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\KnightEngine.Core\KnightEngine.Core.csproj" />
+    </ItemGroup>
+
+</Project>

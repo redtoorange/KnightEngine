@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KnightEngine.GAS", "KnightEngine.GAS\KnightEngine.GAS.csproj", "{1D50E25F-63BE-4B17-BE80-25FE3DB3BCC5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KnightEngine.Core", "KnightEngine.Core\KnightEngine.Core.csproj", "{DCE8651E-8B64-40E9-BC7A-CE43FA204D98}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1D50E25F-63BE-4B17-BE80-25FE3DB3BCC5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1D50E25F-63BE-4B17-BE80-25FE3DB3BCC5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1D50E25F-63BE-4B17-BE80-25FE3DB3BCC5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1D50E25F-63BE-4B17-BE80-25FE3DB3BCC5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DCE8651E-8B64-40E9-BC7A-CE43FA204D98}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCE8651E-8B64-40E9-BC7A-CE43FA204D98}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCE8651E-8B64-40E9-BC7A-CE43FA204D98}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCE8651E-8B64-40E9-BC7A-CE43FA204D98}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
